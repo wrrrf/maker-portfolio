@@ -5,3 +5,10 @@ I got rid of all the foam and made it fully 3d printed. Doesn't improve competit
 ---
 ## I have a CAD model this time!!! :)
 ![so sugoi cad model :3](gallery/hoverv2iso.png)
+
+## I got a bunch of data this time!!! (a lack of data was NOT the issue, I'll explain later)
+
+![hovercraft data](gallery/hoverdata.png)  
+x-axis is the time desired, the y-axis is the potentiometer setting (setting is completely arbitrary, I drew like 50 tick marks and labeled them on the potentiometer, the y-axis tells me what number to spin the potentiometer too).
+
+## Performance
