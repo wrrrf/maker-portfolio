@@ -23,6 +23,10 @@ I don't know if its actually better than not having one, but none of my hovercra
 # Version 1.1 (2025 great oak hovercraft)
 
 Once again, I dont have a whole lot of documentation. It's mostly the same as the previous, except the spinning issue was fixed. This was achieved by adding 2 more rollers on the opposite side, then extending them to take up most of the track.
+---  
 ![more remains](gallery/hoverv1realiso.jpg)  
+what is left of the hovercraft. note plastic mounts and the one dowel that is left. This is where the improved rollers are mounted.  
+
+---  
 ![effect of extended rollers](gallery/hovernospin.png)  
 the extended rollers prevent spinning
