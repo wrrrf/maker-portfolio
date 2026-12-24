@@ -4,4 +4,4 @@ I got rid of all the foam and made it fully 3d printed. Doesn't improve competit
 
 ---
 ## I have a CAD model this time!!! :)
-![so sugoi cad model :3](hoverv2iso.png)
+![so sugoi cad model :3](gallery/hoverv2iso.png)
