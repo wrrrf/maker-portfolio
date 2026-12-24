@@ -21,7 +21,7 @@ Source for the 0.5 degree number:
 Say we have a target time of 18 seconds.  
 D = 1/2 a * t^2; 2D/t^2 = a; a = 2D/t^2  
 we will use D = 1.85m, t=18s  
-a = 0.0114 ms^-2
+a = 0.0114 m*s^-2
 
 acceleration due to gravity at 0.5 degrees:
-a = g sin (0.5 deg) = 0.0855, or **ALMOST 8X THE ACCELERATION REQUIRED TO ACHIEVE A TT OF 18 SECONDS** 
+a = g sin (0.5 deg) = 0.0855 m*s^-2, or **ALMOST 8X THE ACCELERATION REQUIRED TO ACHIEVE A TT OF 18 SECONDS** 
