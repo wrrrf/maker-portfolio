@@ -1,2 +1,2 @@
 # Hovercraft!!  
-[2025 tryots/V1](version_1.md)
+[2025 tryouts/V1](version_1.md)
