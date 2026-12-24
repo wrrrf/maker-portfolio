@@ -12,3 +12,7 @@ I got rid of all the foam and made it fully 3d printed. Doesn't improve competit
 x-axis is the time desired, the y-axis is the potentiometer setting (setting is completely arbitrary, I drew like 50 tick marks and labeled them on the potentiometer, the y-axis tells me what number to spin the potentiometer too).
 
 ## Performance
+
+Welll I placed 6th at regionals :))) . . . with 50% error. (TT 18 seconds, actual time 9 seconds).  
+At this point I've realized that the issue is not my data collection. Instead, the issue is that the track for hovercraft is never flat. If I apply a constant force using the fan, the hovercraft *should* accelerate at a constant acceleration, and the same acceleration will give the same time given the distance traveled is the same. However, since the track is not flat, there is a force due to gravity on the hovercraft, which changes the acceleration. Each track has a different amount of unevenness, so this acceleration due to gravity is *always different* making it incredibly inconsistent. Diagram for reference I guess:
+![muh art](gallery/unflatdiagram.png)
