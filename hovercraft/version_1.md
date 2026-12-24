@@ -20,6 +20,11 @@ I don't know if its actually better than not having one, but none of my hovercra
 
 ---  
 
+To lift the hovercraft, I used an impeller. Impellers hold pressure better than propellers. Here is the impeller:  
+![impeller :)](gallery/v1impeller.png)  
+the motor used was a 360-size motor that I pulled out of a nerf gun. It looked something like this (not the exact motor I used, but this has the same form factor):  
+![motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSguPmB3-MA3xuVLVcpICKt2NtJJQU9Wa5_F2ii_nW1Ng&s=10)  
+
 # Version 1.1 (2025 great oak hovercraft)
 
 Once again, I dont have a whole lot of documentation. It's mostly the same as the previous, except the spinning issue was fixed. This was achieved by adding 2 more rollers on the opposite side, then extending them to take up most of the track.
