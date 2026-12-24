@@ -24,8 +24,6 @@ I don't know if its actually better than not having one, but none of my hovercra
 
 To lift the hovercraft, I used an impeller. Impellers hold pressure better than propellers. Here is the impeller:  
 ![impeller :)](gallery/v1impeller.png)  
-the motor used was a 360-size motor that I pulled out of a nerf gun. It looked something like this (not the exact motor I used, but this has the same form factor):  
-![motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSguPmB3-MA3xuVLVcpICKt2NtJJQU9Wa5_F2ii_nW1Ng&s=10)  
 
 ---
 the full layout of the hovercraft is like this:  
@@ -43,3 +41,7 @@ what is left of the hovercraft. note plastic mounts and the one dowel that is le
 ---  
 ![effect of extended rollers](gallery/hovernospin.png)  
 the extended rollers prevent spinning
+
+--- 
+
+oh yeah, In this version I changed to a larger motor. mainly because I couldn't find the smaller motor on amazon anymore (I ripped it out of a nerf gun initially, all the other motors on amazon of the same form factor were much weaker)
