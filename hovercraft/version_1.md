@@ -34,7 +34,7 @@ the prop mount was not modeled in CAD, so take this artist's rendition I guess. 
 
 Once again, I dont have a whole lot of documentation. It's mostly the same as the previous, except the spinning issue was fixed. This was achieved by adding 2 more rollers on the opposite side, then extending them to take up most of the track.
 ---  
-![more remains](gallery/hoverv1realiso.jpg)  
+![more remains](gallery/hoverv1realiso.png)  
 what is left of the hovercraft. note plastic mounts and the one dowel that is left. This is where the improved rollers are mounted.  
 
 ---  
