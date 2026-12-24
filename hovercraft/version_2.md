@@ -20,7 +20,7 @@ Of course, the unevenness of a track is imperceptible, but even a 0.5 degree slo
 Source for the 0.5 degree number:
 Say we have a target time of 18 seconds.  
 D = 1/2 a * t^2; 2D/t^2 = a; a = 2D/t^2  
-we will use D = 1.85m, t=18s
+we will use D = 1.85m, t=18s  
 a = 0.0114 ms^-2
 
 acceleration due to gravity at 0.5 degrees:
