@@ -4,7 +4,7 @@ I don't have footage of this one running or a picture the device . . . here's a 
 ![remains](gallery/hoverv0iso.jpg)  
 what's left of the tryouts hovercraft . . . note the green bits of plastic. Those are an attempt to add rollers on the side of the hovercraft. They are only on one side because I tried too add a rudder of sorts to 
 add a bias towards that side. Unfortunately, these did not work very well. The rollers are too close to the hovercraft, and they allow the device to flip around in the track.  
-![spinnn](gallery/hoverspin.jpg)  
+![spinnn](gallery/hoverspin.png)  
 example of the device spinning on the track. The red triangle is the front. This is not good.  
 
 ---  
