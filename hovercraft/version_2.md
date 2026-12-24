@@ -19,7 +19,7 @@ At this point I've realized that the issue is not my data collection. Instead, t
 Of course, the unevenness of a track is imperceptible, but even a 0.5 degree slope causes tons of issues (not to mention that a track is often not a constant slope but rather squiggle). My hovercraft is effectively frictionless, so friction can be for the most part ignored.
 Source for the 0.5 degree number:
 Say we have a target time of 18 seconds.  
-D = 1/2 a * t^2; 2D/t^2 = a; a = 2D/t^2 
+D = 1/2 a * t^2; 2D/t^2 = a; a = 2D/t^2  
 we will use D = 1.85m, t=18s
 a = 0.0114 ms^-2
 
