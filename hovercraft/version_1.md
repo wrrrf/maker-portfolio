@@ -1,4 +1,4 @@
-# Version 1 (2026 tryouts hovercraft)  
+# Version 1 (2025 tryouts hovercraft)  
 
 I don't have footage of this one running or a picture the device . . . here's a picture of the cad model and the remains, though.  
 ---  
@@ -19,3 +19,10 @@ air stays under the device for longer since it picks up momentum when going arou
 I don't know if its actually better than not having one, but none of my hovercraft have had issues with hovering, so I never had a reason to do away with it.
 
 ---  
+
+# Version 1.1 (2025 great oak hovercraft)
+
+Once again, I dont have a whole lot of documentation. It's mostly the same as the previous, except the spinning issue was fixed. This was achieved by adding 2 more rollers on the opposite side, then extending them to take up most of the track.
+![more remains](hoverv1realiso.jpg)  
+![effect of extended rollers](gallery/hovernospin.png)  
+the extended rollers prevent spinning
