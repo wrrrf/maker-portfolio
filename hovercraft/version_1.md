@@ -1,3 +1,5 @@
+## as a preface, this first page will have a lot more than the others. A lot of the base design remained the same, new versions are mostly minor changes or differences in manufacturing method with the exception of nats.
+
 # Version 1 (2025 tryouts hovercraft)  
 
 I don't have footage of this one running or a picture the device . . . here's a picture of the cad model and the remains, though.  
@@ -28,7 +30,8 @@ the motor used was a 360-size motor that I pulled out of a nerf gun. It looked s
 ---
 the full layout of the hovercraft is like this:  
 ![layout](gallery/hoverlayout.png)  
-the prop mount was not modeled in CAD, so take this artist's rendition I guess. The prop mount remained the same between tryouts and Great Oak, so you can see what it looks like in the Great Oak section
+the prop mount was not modeled in CAD, so take this artist's rendition I guess. The prop mount remained the same between tryouts and Great Oak, so you can see what it looks like in the Great Oak section  
+THE PROPELLER SPINS AND PUSHES THE HOVERCRAFT FORWARD, TOO ADJUST THE SPEED I USED A POTENTIOMETER. 
 
 # Version 1.1 (2025 great oak hovercraft)
 
