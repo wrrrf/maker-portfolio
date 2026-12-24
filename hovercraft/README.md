@@ -1,2 +1,3 @@
 # Hovercraft!!  
-[2025 tryouts/V1](version_1.md)
+1. [2025 tryouts & Great Oak/V1](version_1.md)
+2. [2025 Regionals & UCSD/V2](version_2.md)
