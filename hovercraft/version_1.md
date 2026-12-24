@@ -2,7 +2,7 @@
 
 # Version 1 (2025 tryouts hovercraft)  
 
-I don't have footage of this one running or a picture the device . . . here's a picture of the cad model and the remains, though.  
+## I don't have footage of this one running or a picture the device . . . here's a picture of the cad model and the remains, though.  
 ---  
 ![remains](gallery/hoverv0iso.jpg)  
 what's left of the tryouts hovercraft . . . note the green bits of plastic. Those are an attempt to add rollers on the side of the hovercraft. They are only on one side because I tried too add a rudder of sorts to 
@@ -30,6 +30,10 @@ the full layout of the hovercraft is like this:
 ![layout](gallery/hoverlayout.png)  
 the prop mount was not modeled in CAD, so take this artist's rendition I guess. The prop mount remained the same between tryouts and Great Oak, so you can see what it looks like in the Great Oak section  
 THE PROPELLER SPINS AND PUSHES THE HOVERCRAFT FORWARD, TOO ADJUST THE SPEED I USED A POTENTIOMETER. 
+
+---
+
+## RESULTS: Remember the whole "this hovercraft can spin out because the rollers do not extend far enough"? well thats what happened at tryouts :c
 
 # Version 1.1 (2025 great oak hovercraft)
 
