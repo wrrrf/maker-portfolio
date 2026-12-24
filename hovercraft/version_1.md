@@ -25,6 +25,11 @@ To lift the hovercraft, I used an impeller. Impellers hold pressure better than 
 the motor used was a 360-size motor that I pulled out of a nerf gun. It looked something like this (not the exact motor I used, but this has the same form factor):  
 ![motor](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSguPmB3-MA3xuVLVcpICKt2NtJJQU9Wa5_F2ii_nW1Ng&s=10)  
 
+---
+the full layout of the hovercraft is like this:  
+![layout](gallery/hoverlayout.png)  
+the prop mount was not modeled in CAD, so take this artist's rendition I guess. The prop mount remained the same between tryouts and Great Oak, so you can see what it looks like in the Great Oak section
+
 # Version 1.1 (2025 great oak hovercraft)
 
 Once again, I dont have a whole lot of documentation. It's mostly the same as the previous, except the spinning issue was fixed. This was achieved by adding 2 more rollers on the opposite side, then extending them to take up most of the track.
