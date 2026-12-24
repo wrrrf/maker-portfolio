@@ -16,3 +16,11 @@ x-axis is the time desired, the y-axis is the potentiometer setting (setting is 
 Welll I placed 6th at regionals :))) . . . with 50% error. (TT 18 seconds, actual time 9 seconds).  
 At this point I've realized that the issue is not my data collection. Instead, the issue is that the track for hovercraft is never flat. If I apply a constant force using the fan, the hovercraft *should* accelerate at a constant acceleration, and the same acceleration will give the same time given the distance traveled is the same. However, since the track is not flat, there is a force due to gravity on the hovercraft, which changes the acceleration. Each track has a different amount of unevenness, so this acceleration due to gravity is *always different* making it incredibly inconsistent. Diagram for reference I guess:
 ![muh art](gallery/unflatdiagram.png)
+Of course, the unevenness of a track is imperceptible, but even a 0.5 degree slope causes tons of issues (not to mention that a track is often not a constant slope but rather squiggle). My hovercraft is effectively frictionless, so friction can be for the most part ignored.
+Source for the 0.5 degree number:
+Say we have a target time of 18 seconds. D = 1/2 a * t^2; 2D/t^2 = a  
+we will use D = 1.85m, t=18s
+a = 0.0114 ms^-2
+
+acceleration due to gravity at 0.5 degrees:
+a = g sin (0.5 deg) = 0.0855, or **ALMOST 8X THE ACCELERATION REQUIRED TO ACHIEVE A TT OF 18 SECONDS** 
