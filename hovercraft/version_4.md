@@ -22,7 +22,7 @@ My initial build was quite messy
 ![messssyyyyyy](gallery/hovermessy.png)  
 All of the circuitry is stored in those boxes with wires coming from them up front. I initially planned on storing them circuitry inside of the hovercraft, but changed my mind when a teammate thought it might be difficult to maintain (I agreed). The new design is probably less maintainable . . .  
   
-![cavity](gallery/overcavity.png)  
+![cavity](gallery/hovercavity.png)  
 The internal cavity. The holes are to route wires, there is a bottom cover not shown in this picture that covers all of this up. The hole does not leak air from under the hovercraft.  
 
 ![cover](gallery/hovercover.png)  
