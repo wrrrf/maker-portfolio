@@ -1,6 +1,4 @@
-## [NEXT VERSION](version_3.md)
-## [PREVIOUS VERSION](version_1.md)
-## [BACK TO HOVERCRAFT](README.md)
+## [NEXT VERSION](version_3.md) [PREVIOUS VERSION](version_1.md) [BACK](README.md) [HOME](../README.md)
 
 # VERSION 2
 ## There really isn't much to show here, documentation at this point is still very poor. (whether or not it would be easy to make a maker portfolio on the topic was not one of my concerns at the time, I mostly have cad files and lists of what went good and what went bad and what I wanna change)
@@ -42,6 +40,4 @@ The slopes for each interval then go into a C program loaded onto a ti-84, which
 
 This didn't end up working, I'm not sure why because this was abandoned for a simpler and likely superior strategy right after UCSD invitational. A theory I had was just that there are not enough measurement points, so the approximation was not close enough. Or my math could have just been wack. You can see for yourself [here](https://github.com/wrrrf/hovercraft/blob/main/hovercraft.c) (the math and physics is done by me, google gemini fixed some (a lot of) non-convergence bugs with the solver though).  
 
-## [NEXT VERSION](version_3.md)
-## [PREVIOUS VERSION](version_1.md)
-## [BACK TO HOVERCRAFT](README.md)
+## [NEXT VERSION](version_3.md) [PREVIOUS VERSION](version_1.md) [BACK](README.md) [HOME](../README.md)
