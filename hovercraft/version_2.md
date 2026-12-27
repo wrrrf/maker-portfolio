@@ -5,6 +5,7 @@ I got rid of all the foam and made it fully 3d printed. Doesn't improve competit
 ---
 ## I have a CAD model this time!!! :)
 ![so sugoi cad model :3](gallery/hoverv2iso.png)
+the holes are mounting holes for boxes to hold my potentiometer and battery.
 
 ## I got a bunch of data this time!!! (a lack of data was NOT the issue, I'll explain later)
 
