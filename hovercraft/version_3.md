@@ -1,4 +1,4 @@
-# OOH AHH VERSION 3 (nats hovercraft :3)
+# VERSION 3 (nats hovercraft :3)
 This time instead of using a fan to propel the hovercraft, I used a motor and a wheel. This is much better because the force due to gravity is negligible in comparison to the torque from a motor, no matter the speed. 
 To adjust the time of the hovercraft I just swapped out some gears.
 
@@ -19,7 +19,9 @@ The next idea that I tried was to, through a gearbox, drive a propeller with the
 ![hopoo](gallery/gearbox.png)  
 While this may have worked if I kept at it for longer, a better idea came up. The few prototypes I built proved to be too weak to handle the torque required to spin both the impeller and propeller.  
 
-## CAD MODEL :))))  
-[natscadmodel](gallery/natsfinaliso.png)  
-Ignore any modifications too the hull, those are not present on the actual hovercraft (The hull actually remains the same from v2, I cadded an upgraded hull but could not justify 14 hours of printing for the upgrades 
+## FINAL NATIONALS HOVERCRAFT
+![natscadmodel](gallery/natsfinaliso.png)  
+Ignore any modifications too the hull, those are not present on the actual hovercraft (The hull remains the same from v2, I cadded an upgraded hull but could not justify 14 hours of printing for the upgrades 
 since getting the thing working was more important).  
+
+The way I settled on for keeping the wheel pressed against the wall was spring loading the hovercraft against the opposite wall. In order to do this, the hovercraft must span both walls, which are 45cm apart by the hovercraft rules. However, by the same rules, the hovercraft must fit in a 40x40x40 box. The rules say a box, not that the hovercraft cannot exceed 40 cm in any measurement, and since the diagonal of a square is longer than it's sides, I was able to make the hovercraft span 45cm while fitting in a 40x40x40 box at the cost of reducing the distance between wheels on the same side, which resulted in less stability and more required tuning to prevent the thing from getting stuck (too much tension) or twisting itself out of alignment (too little tension).  
