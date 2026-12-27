@@ -22,10 +22,10 @@ My initial build was quite messy
 ![messssyyyyyy](gallery/hovermessy.png)  
 All of the circuitry is stored in those boxes with wires coming from them up front. I initially planned on storing them circuitry inside of the hovercraft, but changed my mind when a teammate thought it might be difficult to maintain (I agreed). The new design is probably less maintainable . . .  
   
-![cavity](hovercavity.png)  
+![cavity](gallery/overcavity.png)  
 The internal cavity. The holes are to route wires, there is a bottom cover not shown in this picture that covers all of this up. The hole does not leak air from under the hovercraft.  
 
-![cover](hovercover.png)  
+![cover](gallery/hovercover.png)  
 the bottom cover. it is mounted with screws.  
 
 This build ended up being pretty bad. Not only is it nearly impossible to maintain, it also was very slow (slow is bad because it means the acceleration due to gravity will be proportionally larger compared to the acceleration from thrust). I initially thought the lack of speed was due to my new hovercraft being to heavy (nearly 4.5 kg!!), so as a result I set out to cut weight from my next version.  
@@ -39,6 +39,7 @@ I cut weight by:
 
 ## VERSION 4.1
 
-CAD model:
+CAD model:  
+![yayy cad](gallery/newhoverfinal.png)
 
 
