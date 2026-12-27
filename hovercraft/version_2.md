@@ -10,7 +10,7 @@ the holes are mounting holes for boxes to hold my potentiometer and battery.
 ## I got a bunch of data this time!!! (a lack of data was NOT the issue, I'll explain later)
 
 ![hovercraft data](gallery/hoverdata.png)  
-x-axis is the time desired, the y-axis is the potentiometer setting (setting is completely arbitrary, I drew like 50 tick marks and labeled them on the potentiometer, the y-axis tells me what number to spin the potentiometer too).
+x-axis is the time desired, the y-axis is the potentiometer setting (setting is completely arbitrary, I drew like 50 tick marks on the potentiometer then numbered them from 1 to 50 or so (I think it was 55), the y-axis tells me what number to spin the potentiometer too).
 
 ## Performance
 
