@@ -26,3 +26,10 @@ a = 0.0114 m*s^-2
 
 acceleration due to gravity at 0.5 degrees:
 a = g sin (0.5 deg) = 0.0855 m*s^-2, or **ALMOST 8X THE ACCELERATION REQUIRED TO ACHIEVE A TT OF 18 SECONDS** 
+
+# VERSION 2.1  
+## no physical changes were made. Instead the method for calculating what I should put my potentiometer too was changed.
+
+Rather than only taking in target time, I tried to measure the "unevenness" of the track. It was done like this:  
+![funnylevelactivities](gallery/leveldiagram.png)  
+now this didn't end up working, I'm not sure why because this was abandoned for a simpler and likely superior strategy right after UCSD invitational. A theory I had was just that there are not enough measurement points, so the approximation was not close enough. Or my math could have just been wack. You can see for yourself [here](https://github.com/wrrrf/hovercraft/blob/main/hovercraft.c) (the math and physics is done by me, google gemini fixed some non-convergence bugs with the solver though).
