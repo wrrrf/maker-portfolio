@@ -1,7 +1,9 @@
 # NEW SEASON NEW RULES 0_o  
+
+## VERSION 4
 The new rules require that all propulsion comes from "air pressure", so no more wheel strategy :c. That being said, relays are now allowed. This season's hovercraft will use relays to pulse the motor, and then when 
 the target time is almost reached, the hovercraft will go full send. This way, the hovercraft is always either off or running at full power. When it is off the hovercraft is stationary on the ground. At full power, 
-gravity's effect is negligible compared to the thrust of the hovercraft. This is how I will achieve consistency this time around.  
+gravity's effect is negligible compared to the thrust of the hovercraft. This is how I will achieve consistency this time around. The faster the hovercraft the better, since the acceleration due to gravity is proportionally smaller on a faster hovercraft. To make my hovercraft faster, I swapped out the RS-360 form factor motor for a RS-550 form motor, and used a larger propeller (7(?) inch 2-bladed propeller (not sure because I cut the prop down from 9 inches and cannot find it at the moment) to a 9 inch 3-bladed propeller. The new prop turned out to be too big for the motor, and the motor overheats quickly. This is deemed a worthy tradeoff since A. I would have to buy and wait for a new propeller to ship. B. It gets me more thrust for the same motor (even if efficiency is lower) and C. My hovercraft doesn't run for more than 3 or 4 seconds at a time, due to the pulsing system, so it shouldn't get hot enough under expected operating conditions to pose a problem.
 
 The circuitry consisted of 4 parts:  
 1. A relay oscillator to pulse the hovercraft in the pulsing phase of the run
@@ -9,4 +11,13 @@ The circuitry consisted of 4 parts:
 3. A car relay (later 2). This relay is switched by both the oscillator and the RC circuit, and the car relay switches power to the motor.
 4. A reset switch. This switch resets the RC circuit, it is mounted at the front and is depressed when the starting block is in place, and is lifted when the block is removed. It also freezes the pulsing circuitry and locks to motor to full power until it is let go. Locking the motor to full power while the block is in place ensures the hovercraft will cross the starting line when the block is lifted (as the run time only starts when the hovercraft crosses the starting line).
 Heres the circuit:
-![circuit](gallery/circuitannotated.png)  
+![circuit](gallery/circuitannotated.png)
+
+The RC circuit timing was adjusted by changing the capacitance. While changing the resistance is easier, I don't think it changes the time it takes for a relay to close from a full charge (since the relay needs a certain amount of voltage to hold open, increasing resistance, while it drains the capacitor slower it also reduces voltage across the relay coil.). The capacitance is changed by connecting capacitors in parallel with each other via switches. I ended up needing a TON of capacitors (it totaled to somewhere around 72000 uF).  
+
+My initial build was quite messy  
+![messssyyyyyy](gallery/hovermessy.png)  
+All of the circuitry is stored in those boxes with wires coming from them up front. I initially planned on storing them circuitry inside of the hovercraft, but changed my mind when a teammate thought it might be difficult to maintain (I agreed). The new design isn't much better. This build ended up being pretty bad. Not only is it nearly impossible to maintain, it also was very slow (slow is bad because it means the acceleration due to gravity will be proportionally larger compared to the acceleration from thrust). I initially thought the lack of speed was due to my new hovercraft being to heavy (nearly 4.5 kg!!), so as a result I set out to cut weight from my next version.  
+
+I cut weight by:  
+1. removing the internal 
