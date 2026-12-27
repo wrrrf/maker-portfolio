@@ -1,7 +1,4 @@
 ## [NEXT VERSION](version_2.md) [BACK](README.md) [HOME](../README.md)
-
-## as a preface, this first page will have a lot more than the others. A lot of the base design remained the same, new versions are mostly minor changes or differences in manufacturing method with the exception of nats.
-
 # Version 1 (2025 tryouts hovercraft)  
 
 ## I don't have footage of this one running or a picture the device . . . here's a picture of the cad model and the remains, though.  
