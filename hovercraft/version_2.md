@@ -1,5 +1,5 @@
 # VERSION 2
-## There really isn't much to show here, documentation at this point is still very poor.
+## There really isn't much to show here, documentation at this point is still very poor. (whether or not it would be easy to make a maker portfolio on the topic was not one of my concerns at the time, I mostly have cad files and lists of what went good and what went bad and what I wanna change)
 I got rid of all the foam and made it fully 3d printed. Doesn't improve competition performance but make the thing more durable. I did this to make the hovercraft more consistent, as the somewhat fragile foam hovercraft was a pain to maintain and also damage could alter the behavior of the hovercraft (not good for consistency).
 
 ---
