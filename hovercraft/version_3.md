@@ -30,7 +30,7 @@ The way I settled on for keeping the wheel pressed against the wall was spring l
 
 ### Heres a video of it running:  
 
-<video width="100%" controls preload="metadata">
+<video controls style="width: 50%; height: auto;" preload="metadata">
   <source src="gallery/hoverwheel.mp4" type="video/mp4">
   Your browser does not support the video tag.
 </video>  
