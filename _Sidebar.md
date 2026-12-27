@@ -1,4 +1,7 @@
 ### [HOME](README.md)
 * [HOVERCRAFT](hovercraft/README.md)
-* * hmm
+    * [V1 (2025 Tryouts/Great Oak)](hovercraft/version_1.md)
+    * [V2 (After Great Oak - UCSD Invitational)](hovercraft/version_2.md)
+    * [V3 (2025-26 Nationals](hovercraft/version_3.md)
+    * [V4 (2026-27 Hovercraft](hovercraft/version_4.md)
 * [ROBOT TOUR/EV](robot-tour-electric-vehicle/README.md)
