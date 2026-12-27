@@ -1,3 +1,6 @@
+## [NEXT VERSION](version_2.md)
+## [BACK TO HOVERCRAFT](README.md)
+
 ## as a preface, this first page will have a lot more than the others. A lot of the base design remained the same, new versions are mostly minor changes or differences in manufacturing method with the exception of nats.
 
 # Version 1 (2025 tryouts hovercraft)  
@@ -52,4 +55,7 @@ oh yeah, In this version I changed to a larger motor. mainly because I couldn't 
 
 ---
 
-## RESULTS: This one performed . . . alright at Great Oak. No spinning, but I did not place at great oak, we were in the ballpark of 5 seconds off. I dont remember the details. I initially thought the issue was a lack of data for setting the potentiometer, or due to the cg being variable.
+## RESULTS: This one performed . . . alright at Great Oak. No spinning, but I did not place at great oak, we were in the ballpark of 5 seconds off. I dont remember the details. I initially thought the issue was a lack of data for setting the potentiometer, or due to the cg being variable.  
+
+## [NEXT VERSION](version_2.md)
+## [BACK TO HOVERCRAFT](README.md)
