@@ -1,3 +1,5 @@
+## [NEXT VERSION](version_4.md) [PREVIOUS VERSION](version_2.md) [BACK](README.md) [HOME](../README.md)
+
 # VERSION 3 (nats hovercraft :3)
 This time instead of using a fan to propel the hovercraft, I used a motor and a wheel. This is much better because the force due to gravity is negligible in comparison to the torque from a motor, no matter the speed. 
 To adjust the time of the hovercraft I just swapped out some gears.
@@ -25,3 +27,5 @@ Ignore any modifications too the hull, those are not present on the actual hover
 since getting the thing working was more important).  
 
 The way I settled on for keeping the wheel pressed against the wall was spring loading the hovercraft against the opposite wall. In order to do this, the hovercraft must span both walls, which are 45cm apart by the hovercraft rules. However, by the same rules, the hovercraft must fit in a 40x40x40 box. The rules say a box, not that the hovercraft cannot exceed 40 cm in any measurement, and since the diagonal of a square is longer than it's sides, I was able to make the hovercraft span 45cm while fitting in a 40x40x40 box at the cost of reducing the distance between wheels on the same side, which resulted in less stability and more required tuning to prevent the thing from getting stuck (too much tension) or twisting itself out of alignment (too little tension).  
+
+## [NEXT VERSION](version_4.md) [PREVIOUS VERSION](version_2.md) [BACK](README.md) [HOME](../README.md)
