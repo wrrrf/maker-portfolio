@@ -11,7 +11,7 @@ The circuitry consisted of 4 parts:
 1. A relay oscillator to pulse the hovercraft in the pulsing phase of the run
 2. A RC circuit with an adjustable delay. When this delay finished, this circuit locks to hovercraft to full power until it is turned off or reset is pressed.
 3. A car relay (later 2). This relay is switched by both the oscillator and the RC circuit, and the car relay switches power to the motor.
-4. A reset switch. This switch resets the RC circuit, it is mounted at the front and is depressed when the starting block is in place, and is lifted when the block is removed. It also freezes the pulsing circuitry and locks to motor to full power until it is let go. Locking the motor to full power while the block is in place ensures the hovercraft will cross the starting line when the block is lifted (as the run time only starts when the hovercraft crosses the starting line).
+4. A reset switch. This switch resets the RC circuit, it is mounted at the front and is depressed when the starting block is in place, and is lifted when the block is removed. It also freezes the pulsing circuitry and locks to motor to full power until it is let go. Locking the motor to full power while the block is in place ensures the hovercraft will cross the starting line when the block is lifted (as the run time only starts when the hovercraft crosses the starting line).  
 Heres the circuit:
 ![circuit](gallery/circuitannotated.png)
 
@@ -33,7 +33,7 @@ I cut weight by:
 1. removing the internal cavity (these add a bunch of extra walls when 3d printing).
 2. reducing the wall thickness from 2mm -> 1.2mm (I could probably throw the hovercraft through a window no problem before because it was that beefy)
 3. condensing the circuitry (I will get into how I did this later)
-4. This is now version 4.1 but I don't know where to put the header without making it slightly confusing
+4. This is now version 4.1 but I don't know where to put the header without making it slightly confusing  
 
 
 ## VERSION 4.1
