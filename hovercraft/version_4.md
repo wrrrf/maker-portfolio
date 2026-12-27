@@ -5,6 +5,8 @@ The new rules require that all propulsion comes from "air pressure", so no more 
 the target time is almost reached, the hovercraft will go full send. This way, the hovercraft is always either off or running at full power. When it is off the hovercraft is stationary on the ground. At full power, 
 gravity's effect is negligible compared to the thrust of the hovercraft. This is how I will achieve consistency this time around. The faster the hovercraft the better, since the acceleration due to gravity is proportionally smaller on a faster hovercraft. To make my hovercraft faster, I swapped out the RS-360 form factor motor for a RS-550 form motor, and used a larger propeller (7(?) inch 2-bladed propeller (not sure because I cut the prop down from 9 inches and cannot find it at the moment) to a 9 inch 3-bladed propeller. The new prop turned out to be too big for the motor, and the motor overheats quickly. This is deemed a worthy tradeoff since A. I would have to buy and wait for a new propeller to ship. B. It gets me more thrust for the same motor (even if efficiency is lower) and C. My hovercraft doesn't run for more than 3 or 4 seconds at a time, due to the pulsing system, so it shouldn't get hot enough under expected operating conditions to pose a problem.
 
+Also the rules changed: The hovercraft gets bonus points for carrying up to 1kg of nickels (the more the better up to a max of 1kg). I won't go into to much detail about this, I just added bins to hold nickels where I could fit them.
+
 The circuitry consisted of 4 parts:  
 1. A relay oscillator to pulse the hovercraft in the pulsing phase of the run
 2. A RC circuit with an adjustable delay. When this delay finished, this circuit locks to hovercraft to full power until it is turned off or reset is pressed.
@@ -17,7 +19,25 @@ The RC circuit timing was adjusted by changing the capacitance. While changing t
 
 My initial build was quite messy  
 ![messssyyyyyy](gallery/hovermessy.png)  
-All of the circuitry is stored in those boxes with wires coming from them up front. I initially planned on storing them circuitry inside of the hovercraft, but changed my mind when a teammate thought it might be difficult to maintain (I agreed). The new design isn't much better. This build ended up being pretty bad. Not only is it nearly impossible to maintain, it also was very slow (slow is bad because it means the acceleration due to gravity will be proportionally larger compared to the acceleration from thrust). I initially thought the lack of speed was due to my new hovercraft being to heavy (nearly 4.5 kg!!), so as a result I set out to cut weight from my next version.  
+All of the circuitry is stored in those boxes with wires coming from them up front. I initially planned on storing them circuitry inside of the hovercraft, but changed my mind when a teammate thought it might be difficult to maintain (I agreed). The new design is probably less maintainable . . .  
+  
+![cavity](hovercavity.png)  
+The internal cavity. The holes are to route wires, there is a bottom cover not shown in this picture that covers all of this up. The hole does not leak air from under the hovercraft.  
+
+![cover](hovercover.png)  
+the bottom cover. it is mounted with screws.  
+
+This build ended up being pretty bad. Not only is it nearly impossible to maintain, it also was very slow (slow is bad because it means the acceleration due to gravity will be proportionally larger compared to the acceleration from thrust). I initially thought the lack of speed was due to my new hovercraft being to heavy (nearly 4.5 kg!!), so as a result I set out to cut weight from my next version.  
 
 I cut weight by:  
-1. removing the internal 
+1. removing the internal cavity (these add a bunch of extra walls when 3d printing).
+2. reducing the wall thickness from 2mm -> 1.2mm (I could probably throw the hovercraft through a window no problem before because it was that beefy)
+3. condensing the circuitry (I will get into how I did this later)
+4. This is now version 4.1 but I don't know where to put the header without making it slightly confusing
+
+
+## VERSION 4.1
+
+CAD model:
+
+
