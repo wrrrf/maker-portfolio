@@ -20,6 +20,6 @@ The next idea that I tried was to, through a gearbox, drive a propeller with the
 While this may have worked if I kept at it for longer, a better idea came up. The few prototypes I built proved to be too weak to handle the torque required to spin both the impeller and propeller.  
 
 ## CAD MODEL :))))  
-[natscadmodel](natsfinaliso.png)  
+[natscadmodel](gallery/natsfinaliso.png)  
 Ignore any modifications too the hull, those are not present on the actual hovercraft (The hull actually remains the same from v2, I cadded an upgraded hull but could not justify 14 hours of printing for the upgrades 
 since getting the thing working was more important).  
