@@ -3,7 +3,7 @@
 I have never done anything like this (controlling motors, building a robot, powering it, etc.). All I know are some programming languages (mostly python and java, a little bit of C/C++). The plan was to use 2 steppers (these seemed easy to do, the rationale at the time was that my 3d printer uses them so they
 should be accurate enough), and control them using an Arduino UNO.  
 
-The code for the robot is [here](gallery/robot_v1_code.cpp). You may notice it is not in it's own git repo. For whatever reason I did not have this in a git repo (in fact I had to dig around in old caches to find this, it was not in locations I normally store things in). Good times. The code seems to have corrupted? sorta? (lines 36-60 have some weird stuff going on, it seems that 
+The code for the robot is [here](gallery/robot_v1_code.cpp). You may notice it is not in it's own git repo. For whatever reason I did not have this in a git repo (in fact I had to dig around in old caches to find this, it was not in locations I normally store things in). Good times.
 
 The code reads a list of commands, in this case stored directly in the code as an array of strings. The commands are first preprocessed to determine the time each command gets, then each command is ran by the robot. The code I yanked from the cache happened to have some test commands in it, you can see them starting from line 21 :).  
 
