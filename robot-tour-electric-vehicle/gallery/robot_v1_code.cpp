@@ -34,30 +34,6 @@ char mainList[commandsLength][commandsSize] = {
 };
 
 int lengthCMDS = sizeof(mainList) / sizeof(mainList[0]);
-char buffer[15];
-#line 36 "/home/_wrf_/Documents/acceloptiz/acceloptiz.ino"
-void getCmd(int index);
-#line 67 "/home/_wrf_/Documents/acceloptiz/acceloptiz.ino"
-void stepSteppers();
-#line 83 "/home/_wrf_/Documents/acceloptiz/acceloptiz.ino"
-void moveGrid(float grids);
-#line 99 "/home/_wrf_/Documents/acceloptiz/acceloptiz.ino"
-void run2Rot();
-#line 110 "/home/_wrf_/Documents/acceloptiz/acceloptiz.ino"
-void sumTotSteps();
-#line 135 "/home/_wrf_/Documents/acceloptiz/acceloptiz.ino"
-float calcSpeed(float timeLeft, float stepsLeft, float distance);
-#line 145 "/home/_wrf_/Documents/acceloptiz/acceloptiz.ino"
-void runCourse();
-#line 210 "/home/_wrf_/Documents/acceloptiz/acceloptiz.ino"
-void reset();
-#line 218 "/home/_wrf_/Documents/acceloptiz/acceloptiz.ino"
-void end();
-#line 224 "/home/_wrf_/Documents/acceloptiz/acceloptiz.ino"
-void setup();
-#line 248 "/home/_wrf_/Documents/acceloptiz/acceloptiz.ino"
-void loop();
-#line 36 "/home/_wrf_/Documents/acceloptiz/acceloptiz.ino"
 void getCmd (int index) {
   strcpy(buffer, mainList[index]);
 }
