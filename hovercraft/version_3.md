@@ -37,4 +37,6 @@ The way I settled on for keeping the wheel pressed against the wall was spring l
 
 Oh yeah, I also changed the impeller casing to make the protective shielding easier to mount and less sketchy. I also heard that having a bell inlet improves impeller efficiency (not that it's needed here).
 
+## This hovercraft got 8th at nationals :3
+
 ## [NEXT VERSION](version_4.md) [PREVIOUS VERSION](version_2.md) [BACK](README.md) [HOME](../README.md)
