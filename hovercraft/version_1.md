@@ -1,6 +1,13 @@
 ## [NEXT VERSION](version_2.md) [BACK](README.md) [HOME](../README.md)
 # Version 1 (2025 tryouts hovercraft)  
 
+the layout of the hovercraft is like this (I don't have a picture of the intact device):  
+![layout](gallery/hoverlayout.png)  
+the prop mount was not modeled in CAD, so take this artist's rendition I guess. The prop mount remained the same between tryouts and Great Oak, so you can see what it looks like in the Great Oak section  
+THE PROPELLER SPINS AND PUSHES THE HOVERCRAFT FORWARD, TOO ADJUST THE SPEED I USED A POTENTIOMETER. 
+
+---
+
 ## I don't have footage of this one running or a picture the device . . . here's a picture of the cad model and the remains, though.  
 ---  
 ![remains](gallery/hoverv0iso.jpg)  
@@ -23,12 +30,6 @@ I don't know if its actually better than not having one, but none of my hovercra
 
 To lift the hovercraft, I used an impeller. Impellers hold pressure better than propellers. Here is the impeller:  
 ![impeller :)](gallery/v1impeller.png)  
-
----
-the full layout of the hovercraft is like this:  
-![layout](gallery/hoverlayout.png)  
-the prop mount was not modeled in CAD, so take this artist's rendition I guess. The prop mount remained the same between tryouts and Great Oak, so you can see what it looks like in the Great Oak section  
-THE PROPELLER SPINS AND PUSHES THE HOVERCRAFT FORWARD, TOO ADJUST THE SPEED I USED A POTENTIOMETER. 
 
 ---
 
