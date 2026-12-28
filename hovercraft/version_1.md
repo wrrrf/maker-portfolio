@@ -3,7 +3,7 @@
 
 the layout of the hovercraft is like this (I don't have a picture of the intact device):  
 ![layout](gallery/hoverlayout.png)  
-THE PROPELLER SPINS AND PUSHES THE HOVERCRAFT FORWARD, TOO ADJUST THE SPEED I USED A POTENTIOMETER. 
+The impeller supplies air pressure, which lifts the hovercraft. The propeller in the back pushes the hovercraft forward. The hovercraft's time is adjusted with a potentiometer.
 
 ---
 
