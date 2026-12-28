@@ -40,6 +40,18 @@ I cut weight by:
 ## VERSION 4.1
 
 CAD model:  
-![yayy cad](gallery/newhoverfinal.png)
+![yayy cad](gallery/newhoverfinal.png)  
+Most of the circuitry's weight came from the huge amount of capacitors. To reduce the amount of capacitors needed to achieve a certain amount of delay I switched from 9v to 5v relays, which allowed me to increase the R part of the RC circuit a bit (I still change capacitance to adjust the time). For the delay circuit, I went even further and used a 5v reed relay, which had a much higher coil resistance than a typical relay, and it drained the capacitors even more slowly. I was able to reduce the capacitance requirement from 72000 uF to 40000 uF, just about halving the weight due to capacitors, as well as making the circuitry far more compact. Instead of spreading the circuity over many boxes, it was condensed into 1, further reducing weight and making the hovercraft more maintainable (no mess of wires to work around).  
+
+Heres a video of it running:  
+
+<video controls style="width: 50%; height: auto;" preload="metadata">
+  <source src="gallery/newhover.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>  
+
+This was a slightly earlier version of my hovercraft, before I added the lids, so some nickels fell out.
+
+This run got first place at Mira Loma invitational in December of 2026 :))
 
 
