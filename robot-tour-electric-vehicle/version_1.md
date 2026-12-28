@@ -9,5 +9,5 @@ The code reads a list of commands, in this case stored directly in the code as a
 
 This is what the physical robot looked like (you may notice that my early designs lack concrete CAD files, for these tryout devices I was really concerned about print time and tried to keep 3d printing to a minimum):
 
-![nestofwires](firstrobot.jpg)
+![nestofwires](gallery/firstrobot.jpg)  
 This is not what was ran at tryouts, I could not find a picture of the tryouts robot. However, the tryouts one was completely identical aside from the cooling fan (which I removed, it was unnecessary after adding heatsinks I stole from some other stepper driver), and the tires, which were replaced with some of those rubber bracelets that schools give out during awareness week or something (the ones in this picture were used to bundle vegetables at the supermarket (namely scallions) before being used on my robot).
