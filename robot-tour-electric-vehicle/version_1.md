@@ -3,7 +3,7 @@
 I have never done anything like this (controlling motors, building a robot, powering it, etc.). All I know are some programming languages (mostly python and java, a little bit of C/C++). The plan was to use 2 steppers (these seemed easy to do, the rationale at the time was that my 3d printer uses them so they
 should be accurate enough), and control them using an Arduino UNO.  
 
-The code for the robot is [here](gallery/robot_v1_code.cpp). You may notice it is not in it's own git repo. For whatever reason I did not have this in a git repo (in fact I had to dig around in old caches to find this, it was not in locations I normally store things in). Good times.
+The code for the robot is [here](gallery/robot_v1_code.cpp). You may notice it is not in it's own git repo. For whatever reason I did not have this version controlled (in fact I had to dig around in ~/.cache to find this, it was not in locations I normally store things in). Good times.
 
 The code reads a list of commands, in this case stored directly in the code as an array of strings. The commands are first preprocessed to determine the time each command gets, then each command is ran by the robot. The code I yanked from the cache happened to have some test commands in it, you can see them starting from line 21 :).  
 
@@ -22,3 +22,7 @@ So this version did get version control, but the repo is very messy and has a to
 In this version I switched from an arduino uno to a pico 2, which is far more powerful and can run python (I will use micropython) (which I am FAR more familiar with compared to C++). I also switched from drv8833 to 8825, the latter of which is current-limited which should help with the curving. The codebase is now over multiple files. The structure is still the same, (read, preprocess, execute), but now things are split into their own files. main.py runs when the pico is powered on and handles listening for the button press to start the run, it also contains the commands and acts as a linker of sorts for the other code. robot.py is where most of the logic for following commands are, and there is also a stepper driver that I wrote because I thought it would be faster than getting a library for some reason.  
 
 [main.py](https://github.com/wrrrf/robot/blob/277dbb02b457b062d25f87c55cf21db0ced016d4/main.py) [robot.py](https://github.com/wrrrf/robot/blob/277dbb02b457b062d25f87c55cf21db0ced016d4/robot_basic.py) [stepper driver](https://github.com/wrrrf/robot/blob/277dbb02b457b062d25f87c55cf21db0ced016d4/stepper_driver.py)
+
+Mechanically, the robot is pretty much identical. The chassis is now mostly 3d printed, I guess.  
+![thingy](gallery/firstpico.png)  
+The bracelets I got for free from red ribbon week at my school are visible in this picture. You can also see an IMU mounted, this was not used at competition.
