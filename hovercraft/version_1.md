@@ -3,7 +3,6 @@
 
 the layout of the hovercraft is like this (I don't have a picture of the intact device):  
 ![layout](gallery/hoverlayout.png)  
-the prop mount was not modeled in CAD, so take this artist's rendition I guess. The prop mount remained the same between tryouts and Great Oak, so you can see what it looks like in the Great Oak section  
 THE PROPELLER SPINS AND PUSHES THE HOVERCRAFT FORWARD, TOO ADJUST THE SPEED I USED A POTENTIOMETER. 
 
 ---
