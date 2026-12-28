@@ -15,6 +15,7 @@ This is not what was ran at tryouts, I could not find a picture of the tryouts r
 I used an arduino uno to control 2 nema 17 stepper motors. To drive the motors, I used 2 drv8833 double-h bridge drivers. These drivers are bad but I do not know yet. They are not current limited, and as a result one motor can starve the other of current.  
 
 This robot cannot go in a straight line at all. It's probably a combination of poor print quality on the wheels, poor traction, and most importantly, non-current limited drivers.  
+At tryouts it curved right off the track both times.
 
 # Version 1.1
 So this version did get version control, but the repo is very messy and has a ton of unused imports/libraries. Anything with a component name on it (ex. mpu6050.py), with Piicodev in the name, or vector3d are libraries that I imported while experimenting with an IMU, which ended up drifting way too much. These persist for a lot longer than the probably should before being cleaned up. 
@@ -23,6 +24,8 @@ In this version I switched from an arduino uno to a pico 2, which is far more po
 
 [main.py](https://github.com/wrrrf/robot/blob/277dbb02b457b062d25f87c55cf21db0ced016d4/main.py) [robot.py](https://github.com/wrrrf/robot/blob/277dbb02b457b062d25f87c55cf21db0ced016d4/robot_basic.py) [stepper driver](https://github.com/wrrrf/robot/blob/277dbb02b457b062d25f87c55cf21db0ced016d4/stepper_driver.py)
 
-Mechanically, the robot is pretty much identical. The chassis is now mostly 3d printed, I guess.  
+Mechanically, the robot is pretty much identical. The chassis is now fully 3d printed, I guess.  
 ![thingy](gallery/firstpico.png)  
-The bracelets I got for free from red ribbon week at my school are visible in this picture. You can also see an IMU mounted, this was not used at competition.
+The bracelets I got for free from red ribbon week at my school are visible in this picture. You can also see an IMU mounted, this was not used at competition. In this picture, the drivers are still 8833 but 8825 was installed later.
+
+While switching drivers did reduce the amount of curving, the robot still curved. It was probably because the steppers still skip steps on harder accelerations, and the wheels also slip.  
