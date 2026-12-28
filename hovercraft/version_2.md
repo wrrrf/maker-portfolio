@@ -14,6 +14,13 @@ the holes are mounting holes for boxes to hold my potentiometer and battery.
 ![hovercraft data](gallery/hoverdata.png)  
 x-axis is the time desired, the y-axis is the potentiometer setting (setting is completely arbitrary, I drew like 50 tick marks on the potentiometer then numbered them from 1 to 50 or so (I think it was 55), the y-axis tells me what number to spin the potentiometer too).
 
+Video of it running :)  
+<video controls style="width: 50%; height: auto;" preload="metadata">
+  <source src="gallery/oldesthover.mp4" type="video/mp4">
+  Your browser does not support the video tag.
+</video>  
+
+
 ## Performance
 
 Welll I placed 6th at regionals :))) . . . with 50% error. (TT 18 seconds, actual time 9 seconds).  
