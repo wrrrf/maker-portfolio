@@ -1,3 +1,5 @@
+## [PREVIOUS VERSION](version_1.md) [NEXT VERSION](version_3.md) [BACK](README.md) [HOME](../README.md)
+
 # VERSION 2 (USC)
 ## Time to make it closed loop :).
 Attempts to make it closed loop were made before with an IMU, but they never got anywhere because no matter how much calibration I did the gyro still drifted a lot more than acceptable.  
@@ -29,4 +31,4 @@ At UCSD it actually worked and got 2nd place :))).
 </video>  
 This video is sped up by 2 times (otherwise its 72 seconds of very slow robot footage).  
 
-
+## [PREVIOUS VERSION](version_1.md) [NEXT VERSION](version_3.md) [BACK](README.md) [HOME](../README.md)
