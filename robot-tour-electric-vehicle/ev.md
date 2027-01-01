@@ -1,3 +1,5 @@
+## [PREVIOUS VERSION](version_2.md) [BACK](README.md) [HOME](../README.md)
+
 # ELECTRIC VEHICLE
 ## this is in the same section as robot tour because it is literally just my robot from robot tour, modified slightly.
 
@@ -14,3 +16,5 @@ Steppers ended up being to slow and would stall when trying to accelerate at hig
 pic of the finished product:  
 ![ev](gallery/ev.png)  
 Unfortunately, I don't have a video of the thing running, (tryouts is pretty rarely recorded). Performance was acceptable, it pushed the water bottle beyond the bonus line and got reasonably close to the target point (I don't remember how far, in the ballpark of 5cm or so).
+
+## [PREVIOUS VERSION](version_2.md) [BACK](README.md) [HOME](../README.md)
