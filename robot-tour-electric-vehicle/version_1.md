@@ -1,3 +1,5 @@
+## [HOVERCRAFT](../hovercraft/README.md) [NEXT VERSION](version_2.md) [BACK](README.md) [HOME](../README.md)
+
 # Version 1!!
 ### So at this point I don't know what I'm doing . . . like at all . . .
 I have never done anything like this (controlling motors, building a robot, powering it, etc.). All I know are some programming languages (mostly python and java, a little bit of C/C++). The plan was to use 2 steppers (these seemed easy to do, the rationale at the time was that my 3d printer uses them so they
@@ -29,3 +31,5 @@ Mechanically, the robot is pretty much identical. The chassis is now fully 3d pr
 The bracelets I got for free from red ribbon week at my school are visible in this picture. You can also see an IMU mounted, this was not used at competition. In this picture, the drivers are still 8833 but 8825 was installed later.
 
 While switching drivers did reduce the amount of curving, the robot still curved. It was probably because the steppers still skip steps on harder accelerations, and the wheels also slip.  
+
+## [HOVERCRAFT](../hovercraft/README.md) [NEXT VERSION](version_2.md) [BACK](README.md) [HOME](../README.md)
